@@ -196,8 +196,10 @@ repos:
   # managed-by-populate-pre-commit end: readme-toc.yaml
   # managed-by-populate-pre-commit start: rust.yaml
   - repo: https://github.com/tobinjt/rust-pre-commit-checks
-    rev: v1.3.1
+    rev: v1.4.0
     hooks:
+    - id: cargo-audit
+      priority: linter
     - id: cargo-check
       priority: linter
     - id: cargo-clippy
